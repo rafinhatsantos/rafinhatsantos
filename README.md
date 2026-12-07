@@ -19,6 +19,17 @@ Most of my work lives in private company repositories, so this page is a summary
 - 🚀 **~1,000 commits** across web, backend and mobile codebases
 - 🔁 Comfortable owning a feature from the first ticket to production deploy
 - 🤖 Currently exploring **AI agents applied to the developer workflow**
+- 🏄 Founder of **[Vale o Pico](https://valeopico.com.br)**, a surf forecast and community for Brazil
+
+---
+
+### 🏄 Founder: Vale o Pico
+
+I founded and build **[Vale o Pico](https://valeopico.com.br)**, a surf forecast for Brazil in Portuguese. It scores each of the 100 surf spots on the coast, so you can tell at a glance if a spot is worth the trip, and it has a community layer with condition reports.
+
+- 🌐 **Live at [valeopico.com.br](https://valeopico.com.br)**
+- 🧱 Built end to end: product, web app, API and infrastructure
+- ⚙️ **Stack:** Next.js · TypeScript · Express · TypeORM · PostgreSQL (Neon) · Vercel
 
 ---
 
